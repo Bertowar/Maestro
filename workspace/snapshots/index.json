@@ -1,0 +1,114 @@
+[
+  {
+    "id": "snap-mxdbu6o2-1ul",
+    "createdAt": "2026-12-07T13:49:31.586Z",
+    "reason": "Antes de restaurar fluxo de exemplo",
+    "hash": "53f9122b76b0373eb0b6598c87a702332768da456f5587f5875368ced748626c",
+    "completedCount": 0,
+    "totalCount": 4,
+    "filePath": "workspace/snapshots/snap-mxdbu6o2-1ul.md"
+  },
+  {
+    "id": "snap-mxdbu6fd-o8e",
+    "createdAt": "2026-12-07T13:49:31.273Z",
+    "reason": "Plano inicial de wf-bu6fc",
+    "hash": "53f9122b76b0373eb0b6598c87a702332768da456f5587f5875368ced748626c",
+    "completedCount": 0,
+    "totalCount": 4,
+    "filePath": "workspace/snapshots/snap-mxdbu6fd-o8e.md"
+  },
+  {
+    "id": "snap-mxdbu6fc-2cs",
+    "createdAt": "2026-12-07T13:49:31.272Z",
+    "reason": "Antes de iniciar nova solicitação",
+    "hash": "4641ba1d6160c1c078abbd79c056e62edd9032765bed57e7eefb08380e9d8ee4",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdbu6fc-2cs.md"
+  },
+  {
+    "id": "snap-mxdbu6e1-sr1",
+    "createdAt": "2026-12-07T13:49:31.225Z",
+    "reason": "Antes de restaurar fluxo de exemplo",
+    "hash": "a52a77dccce38e450e0d5f6d1742dd6908c988ed6b354303999c1d16f8765deb",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdbu6e1-sr1.md"
+  },
+  {
+    "id": "snap-mxdbr6fu-fyx",
+    "createdAt": "2026-12-07T13:47:11.322Z",
+    "reason": "Antes de restaurar fluxo de exemplo",
+    "hash": "63a63208ef4ac04c8336b76e4a57e3badb85aed6b73496b58da6eff707d365a2",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdbr6fu-fyx.md"
+  },
+  {
+    "id": "snap-mxdarsj9-kwr",
+    "createdAt": "2026-12-07T13:19:40.341Z",
+    "reason": "Antes de restaurar fluxo de exemplo",
+    "hash": "d84a034d972d6d104daf8b5285c12837e714726c24fda6f7d8d321095f42311a",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdarsj9-kwr.md"
+  },
+  {
+    "id": "snap-mxdarsj3-m5s",
+    "createdAt": "2026-12-07T13:19:40.335Z",
+    "reason": "Resolução de escalonamento em T-02",
+    "taskId": "T-02",
+    "hash": "ea5b4d02b17ea1c1a62d802752fb00fc0975552f29b36354595505bb6fc6e5a4",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdarsj3-m5s.md"
+  },
+  {
+    "id": "snap-mxdarsi8-xzx",
+    "createdAt": "2026-12-07T13:19:40.304Z",
+    "reason": "Antes de solicitar revisão em T-02",
+    "taskId": "T-02",
+    "hash": "ff5df771feafda77da1af903efeb241db226293a5f7f8fd48e1d6cdd5ef892e2",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdarsi8-xzx.md"
+  },
+  {
+    "id": "snap-mxdarshz-0cj",
+    "createdAt": "2026-12-07T13:19:40.295Z",
+    "reason": "Antes de solicitar revisão em T-02",
+    "taskId": "T-02",
+    "hash": "0553cee07fd025a7137adf8f74890fd46d0aa81fc0e522d2d2efe1147e13fa3c",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxdarshz-0cj.md"
+  },
+  {
+    "id": "snap-mxd88sjj-gvr",
+    "createdAt": "2026-12-07T12:08:54.655Z",
+    "reason": "Backup automático antes de restaurar snap-mxd88sj8-ls3",
+    "hash": "0431d213b35054e4e513e121cca3ca5155d374e982622f023e28f804468d6fe0",
+    "completedCount": 2,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxd88sjj-gvr.md"
+  },
+  {
+    "id": "snap-mxd88sj8-ls3",
+    "createdAt": "2026-12-07T12:08:54.644Z",
+    "reason": "Antes de aprovar T-02 (Implementação do módulo de ingestão e normalização)",
+    "taskId": "T-02",
+    "hash": "990b10e93fb9ea66e595ae8a8778242ffaa14e3d772b02ca456ebb4bcb23b8d0",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxd88sj8-ls3.md"
+  },
+  {
+    "id": "snap-mxd88n0k-n1s",
+    "createdAt": "2026-12-07T12:08:47.492Z",
+    "reason": "Estado inicial do workflow",
+    "hash": "990b10e93fb9ea66e595ae8a8778242ffaa14e3d772b02ca456ebb4bcb23b8d0",
+    "completedCount": 1,
+    "totalCount": 5,
+    "filePath": "workspace/snapshots/snap-mxd88n0k-n1s.md"
+  }
+]

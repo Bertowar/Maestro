@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    background-color: #080b14;
+    color: #f1f5f9;
+  }
+
+  body {
+    background-color: #080b14;
+    background-image:
+      radial-gradient(ellipse 65% 45% at 88% 4%, rgba(37, 99, 235, 0.16), transparent 62%),
+      radial-gradient(ellipse 50% 45% at 10% 94%, rgba(29, 78, 216, 0.11), transparent 60%);
+    background-attachment: fixed;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, textarea.font-mono, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  /* Subtle dark scrollbars matching the obsidian canvas */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080b14;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.2);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.35);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.maestro-card {
+  background-color: #0f1629;
+  border: 1px solid rgba(96, 165, 250, 0.16);
+}
+
+.maestro-hub-glow {
+  box-shadow:
+    0 0 0 1px rgba(96, 165, 250, 0.45),
+    0 12px 32px -10px rgba(37, 99, 235, 0.48);
+}
+
+.maestro-canvas-grid {
+  background-color: #070b14;
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

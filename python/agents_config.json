@@ -1,0 +1,23 @@
+{
+  "description": "Configuração dos sistemas locais de IA instalados no PC (sem uso de APIs externas).",
+  "agents": {
+    "antigravity": {
+      "mode": "file_drop",
+      "command": ["antigravity", "--prompt-file", "{prompt_file}"],
+      "stdin_prompt": false,
+      "inbox_dir": ".agents/inbox/antigravity",
+      "outbox_dir": ".agents/outbox/antigravity",
+      "poll_seconds": 1.5,
+      "timeout_seconds": 1800
+    },
+    "claude": {
+      "mode": "cli",
+      "command": ["claude", "-p"],
+      "stdin_prompt": true,
+      "inbox_dir": ".agents/inbox/claude",
+      "outbox_dir": ".agents/outbox/claude",
+      "poll_seconds": 1.5,
+      "timeout_seconds": 1800
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "rotina-revisao-semanal",
+    "name": "Revisão Semanal de Código e Segurança",
+    "objective": "Auditar módulos locais em Python, mapear gargalos, conferir segredos expostos e gerar relatório semanal para aprovação.",
+    "template": "refactor_audit",
+    "cadence": "weekly",
+    "timeOfDay": "09:00",
+    "dayOfWeek": 1,
+    "intervalHours": 24,
+    "enableParallel": true,
+    "draftMode": true,
+    "enabled": false,
+    "lastRunAt": null,
+    "nextRunAt": null,
+    "runCount": 0
+  },
+  {
+    "id": "rotina-pipeline-diario",
+    "name": "Checklist Diário de Pipeline Python Local",
+    "objective": "Validar scripts locais de extração e transformação, executar suíte de testes pytest e empacotar resumo executivo em rascunho.",
+    "template": "python_pipeline",
+    "cadence": "daily",
+    "timeOfDay": "08:30",
+    "dayOfWeek": 1,
+    "intervalHours": 24,
+    "enableParallel": false,
+    "draftMode": true,
+    "enabled": false,
+    "lastRunAt": null,
+    "nextRunAt": null,
+    "runCount": 0
+  }
+]

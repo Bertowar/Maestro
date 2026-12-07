@@ -1,0 +1,8 @@
+{
+  "name": "Maestro MD",
+  "description": "Painel de controle em tempo real via WebSockets e arquivo Markdown para orquestração autônoma de tarefas entre IAs locais (Antigravity e Claude) com aprovação humana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
